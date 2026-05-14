@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Навчальний сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./styles/switchTheme.css" />
+  </head>
+  <body class="">
+    <!-- HEADER -->
+    <header class="header">
+      <nav>
+        <ul class="nav-list">
+          <li><a href="#">Головна</a></li>
+          <li><a href="#">Про нас</a></li>
+          <li><a href="#">Послуги</a></li>
+          <li><a href="#">Контакти</a></li>
+        </ul>
+      </nav>
+
+      <div class="switch">
+        <input
+          id="switch"
+          class="switch__input"
+          name="switch"
+          type="checkbox"
+        />
+        <label class="switch__label" for="switch"></label>
+      </div>
+    </header>
+
+    <!-- CONTENT -->
+    <main class="content">
+      <h2 id="header-id" class="header-class"><span>Д</span>емонстрація CSS</h2>
+      <h2 class="header-class">Демонстрація CSS</h2>
+      <button id="button-id" class="button-class">Змінити заголовок</button>
+
+      <div class="box-container custom-box">
+        <div class="box box1">Box 1</div>
+        <div class="box box2">Box 2</div>
+        <div class="box box3">Box 3</div>
+        <div class="box box4">Box 4</div>
+      </div>
+
+      <button id="button-box-id" class="button-class">
+        Змінити стилі боксів
+      </button>
+
+      <div class="card-container">
+        <div class="card">
+          <div class="card-image-block">
+            <img href="" />
+          </div>
+          <div class="card-text-block">
+            <h2>Test</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button type="submit"></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image-block">
+            <img href="" />
+          </div>
+          <div class="card-text-block">
+            <h2>Test</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button type="submit"></button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-image-block">
+            <img href="" />
+          </div>
+          <div class="card-text-block">
+            <h2>Test</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <button type="submit"></button>
+          </div>
+        </div>
+      </div>
+
+      <button id="button-cart-id" class="button-class">Сховати блок</button>
+
+      <div>
+        <ul class="list">
+          <li>Пункт 1</li>
+          <li>Пункт 2</li>
+          <li>Пункт 3</li>
+        </ul>
+      </div>
+
+      <button id="button-list-id" class="button-class">
+        Додати новий елемент
+      </button>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer"></footer>
+    <script src="./script.js"></script>
+  </body>
+</html>

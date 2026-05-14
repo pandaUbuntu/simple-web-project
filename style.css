@@ -1,0 +1,204 @@
+/* Скидання базових стилів */
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+
+body {
+	line-height: 1;
+}
+
+ol, ul {
+	list-style: none;
+}
+
+blockquote, q {
+	quotes: none;
+}
+
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+h2{
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 900;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Lato", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    background-color: #a2a2a2;
+}
+
+/* HEADER */
+.header {
+    background-color: #333;
+    padding: 15px;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.nav-list a {
+    color: white;
+    text-decoration: none;
+}
+
+/* CONTENT */
+.content {
+    flex: 1; 
+    padding: 20px;
+}
+
+/* BOXES */
+
+.box-container {
+    display: flex;
+    margin-top: 20px;
+    background-color: rgb(255, 223, 18);
+    height: 200px;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: darkblue;
+    color: white;
+    margin: 5px;
+    padding: 10px;
+}
+
+.box1 {
+
+}
+
+.box2 {
+
+}
+
+.box3 {
+
+}
+
+.box4 {
+
+}
+
+.card-container{
+    display: flex;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #ff2f24;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+.header-class {
+    font-size: 40px;
+    color:blue;
+}
+
+.header-class span {
+    color: red;
+    font-weight: 900;
+}
+
+
+#header-id {  
+    font-family: "Fira Sans", sans-serif;
+    font-weight: 400;
+}
+
+
+.wrapper{
+    max-width: 971px;
+
+    .content{
+
+        img{
+            width: 60%;
+        }
+    }
+}
+
+.button-class{
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 20px;
+    margin: 20px;
+}
+
+.custom-box div.box{
+    width: 200px;
+    height: 200px;
+    background-color: #fd4e4e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.list{
+    list-style: disc;
+    margin-left: 20px;
+    font-size: 26px;
+}
+
+.red-li{
+    color: red;
+}
