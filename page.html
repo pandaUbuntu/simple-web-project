@@ -13,52 +13,101 @@
       href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./page.css" />
   </head>
   <body>
     <div class="wrapper">
       <header class="header">
-        <div class="logo">
-
-        </div>
-        <div class="switch">
-          
-        </div>
+        <div class="logo"></div>
+        <div class="switch"></div>
       </header>
 
       <!-- CONTENT -->
       <main class="content">
-        <h1 class="content-header">Заголовок</h1>
-        971 558
-        <div class="author-wrapper">
+        <h1 class="content-header">Registration Page</h1>
+        <form id="registrationForm">
+          <div class="form-group">
+            <label for="usernameName">Username:</label>
+            <input type="text" id="usernameId" name="usernameName" required />
+          </div>
 
-        </div>
-        <div class="dots">
-        </div>
-        <img class="content-image" src="./assets/image.png" alt="Image" />
-        <p class="content-text">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-          sollicitudin, nunc ut efficitur cursus, enim nisl convallis nunc, a
-          efficitur enim nisl in nunc. Sed at nisi sed odio bibendum
-          consectetur. Curabitur ac ligula id mi efficitur commodo. In
-          consectetur, nisl at convallis tincidunt, nunc nisl aliquam nunc, a
-          efficitur enim nisl in nunc. Sed at nisi sed odio bibendum
-          consectetur. Curabitur ac ligula id mi efficitur commodo.</p>
+          <div class="form-group">
+            <label for="emailName">Email:</label>
+            <input type="email" id="emailId" name="emailName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="passwordName">Password:</label>
+            <input
+              type="password"
+              id="passwordId"
+              name="passwordName"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPasswordName">Confirm Password:</label>
+            <input
+              type="password"
+              id="confirmPasswordId"
+              name="confirmPasswordName"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="birthDayName">Birth Day:</label>
+            <input type="date" id="birthDayId" name="birthDayName" required />
+          </div>
+
+          <div class="form-group">
+            <label for="countryName">Country:</label>
+            <select id="countryId" name="countryName" required>
+              <option value="">Select a country</option>
+              <option value="usa">USA</option>
+              <option value="ukraine">Ukraine</option>
+              <option value="canada">Canada</option>
+              <option value="australia">Australia</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="termsName">
+              <input type="checkbox" id="termsId" name="termsName" required />I
+              agree to the terms and conditions</label
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="genderName">Gender:</label>
+            <input
+              type="radio"
+              id="genderMaleId"
+              name="genderName"
+              value="male"
+              required
+            />
+            <label class="radio-label" for="genderMaleId">Male</label>
+            <input
+              type="radio"
+              id="genderFemaleId"
+              name="genderName"
+              value="female"
+              required
+            />
+            <label class="radio-label" for="genderFemaleId">Female</label>
+          </div>
+
+          <div class="form-group">
+            <button type="submit" class="submit-button">Register</button>
+          </div>
+        </form>
       </main>
 
       <!-- FOOTER -->
-      <footer class="footer">
-        <div>
-
-        </div>
-        <div>
-
-        </div>
-        <div>
-
-        </div>
-      </footer>
+      <footer class="footer"></footer>
     </div>
-    <!-- HEADER -->
+    <script src="./pageScript.js"></script>
   </body>
 </html>
